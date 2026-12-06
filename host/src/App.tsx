@@ -5,12 +5,17 @@ const Mfe1 = lazy(
 );
 
 function App() {
+
+  const logMessage = (msg: string) => {
+    alert(msg);
+  }
+
   return (
     <div>
       <h1>Host Application</h1>
 
       <Suspense fallback={<p>Loading...</p>}>
-        <Mfe1 />
+        <Mfe1 name="burak" onLog={logMessage}/>
       </Suspense>
     </div>
   );
